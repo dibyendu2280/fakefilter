@@ -1,6 +1,6 @@
 # Fake and Temp Mail Providers
 # https://github.com/7c/fakefilter
-# Last Update: 2022-02-26T15:44:23.540Z
+# Last Update: 2022-02-26T19:42:15.578Z
 
 
 ## 20minutemail.com
@@ -65,6 +65,8 @@ lsadinl.com
 niceteeshop.com
 rtfie.site
 mantutimaison.com
+nonise.com
+pubiy.site
 
 ## emailfake.com
 tchoeo.com
@@ -89,6 +91,9 @@ phonestlebuka.com
 sewce.com
 riniiya.com
 btcmod.com
+happiseektest.com
+nalsci.com
+eeuasi.com
 
 ## emailondeck.com
 matchingwrw.com
@@ -148,6 +153,10 @@ gmailer.site
 cggup.com
 rlooa.com
 alvinneo.com
+drstshop.com
+gmailvn.net
+mantutivie.com
+eluvit.com
 
 ## getnada.com
 tafmail.com
@@ -199,6 +208,7 @@ tempemail.daniel-james.me
 uacro.com
 www.barryogorman.com
 nezzart.com
+cetpass.com
 
 ## temp-mail.io
 crossmailjet.com
@@ -213,6 +223,7 @@ popcornfly.com
 best-john-boats.com
 appzily.com
 blondemorkin.com
+bestparadize.com
 
 ## tempail.com
 vusra.com
@@ -233,6 +244,7 @@ thichanthit.com
 thecarinformation.com
 kellychibale-researchgroup-uct.com
 musiccode.me
+norwegischlernen.info
 
 ## yopmail.com
 yopmail.com
