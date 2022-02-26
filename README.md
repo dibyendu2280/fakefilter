@@ -4,3 +4,10 @@ The intention of this project is to sweep temporary and fake email addresses fro
 ## Adding new Providers
 Please help us to add new Providers to this list, simply create an issue with the title as providers main sitedomain, this way we can group them by domain.
 
+## Formats
+[Markdown](markdown/README.md)
+
+[Json](json/data.json)
+
+[Txt](txt/data.txt)
+
