@@ -1,6 +1,6 @@
 # Fake and Temp Mail Providers
 # https://github.com/7c/fakefilter
-# Last Update: 2022-02-26T15:33:52.773Z
+# Last Update: 2022-02-26T15:44:23.540Z
 
 
 ## 20minutemail.com
