@@ -1,6 +1,6 @@
 # Fake and Temp Mail Providers
 # https://github.com/7c/fakefilter
-# Last Update: 2022-02-26T19:42:15.578Z
+# Last Update: 2022-02-27T12:03:40.401Z
 
 
 ## 20minutemail.com
@@ -39,6 +39,9 @@ emltmp.com
 10mail.tk
 supere.ml
 flymail.tk
+emlpro.com
+freeml.net
+spymail.one
 
 ## email-fake.com
 refap.site
@@ -67,6 +70,17 @@ rtfie.site
 mantutimaison.com
 nonise.com
 pubiy.site
+mexcool.com
+roidirt.com
+freeallapp.com
+bbtspage.com
+plexvenet.com
+asifboot.com
+alvinneo.com
+gmailco.ml
+ferryardianaliasemailgenerator.tk
+portadosfundos.ml
+rustracker.site
 
 ## emailfake.com
 tchoeo.com
@@ -94,9 +108,24 @@ btcmod.com
 happiseektest.com
 nalsci.com
 eeuasi.com
+emvil.com
+boranora.com
+eetieg.com
+densss.com
+uioct.com
+songshnagu.com
+gmailni.com
+hotmail.red
+eluvit.com
+usbvap.com
+gmailiz.com
+joss.live
+oanhxintv.com
+livegolftv.com
 
 ## emailondeck.com
 matchingwrw.com
+qvharrisu.com
 
 ## fakemail.io
 fakemail.io
@@ -129,6 +158,8 @@ hypenated-domain.com
 thespamfather.com
 mailbiscuit.com
 itsjiff.com
+spamsandwich.com
+pizzajunk.com
 
 ## generator.email
 isueir.com
@@ -157,6 +188,20 @@ drstshop.com
 gmailvn.net
 mantutivie.com
 eluvit.com
+taikz.com
+freeallapp.com
+gmailiz.com
+uhpanel.com
+gazetecizgi.com
+aihtnb.com
+hasevo.com
+eetieg.com
+iymktphn.com
+agung001.com
+mumbama.com
+mailcuk.com
+filezr.site
+xlsmail.com
 
 ## getnada.com
 tafmail.com
@@ -170,6 +215,7 @@ getairmail.com
 clrmail.com
 vomoto.com
 givmail.com
+robot-mail.com
 
 ## guerrillamail.com
 sharklasers.com
@@ -209,6 +255,13 @@ uacro.com
 www.barryogorman.com
 nezzart.com
 cetpass.com
+i.xcode.ro
+drivetagdev.com
+fls4.gleeze.com
+isdaq.com
+t.psh.me
+o.spamtrap.ro
+sroff.com
 
 ## temp-mail.io
 crossmailjet.com
@@ -224,6 +277,9 @@ best-john-boats.com
 appzily.com
 blondemorkin.com
 bestparadize.com
+kobrandly.com
+block521.com
+cashflow35.com
 
 ## tempail.com
 vusra.com
@@ -245,6 +301,7 @@ thecarinformation.com
 kellychibale-researchgroup-uct.com
 musiccode.me
 norwegischlernen.info
+acrossgracealley.com
 
 ## yopmail.com
 yopmail.com
