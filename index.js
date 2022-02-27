@@ -11,7 +11,7 @@ function getDomain(email) {
 }
 
 function isFakeDomain(domain) {
-    return json.flat.includes(domain.toLowerCase())
+    return json.domains.hasOwnProperty(domain.toLowerCase())
 }
 
 function isFakeEmail(email) {
