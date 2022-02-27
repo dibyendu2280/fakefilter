@@ -1,6 +1,6 @@
 # Fake and Temp Mail Providers
 # https://github.com/7c/fakefilter
-# Last Update: 2022-02-27T14:53:56.987Z
+# Last Update: 2022-02-27T17:36:21.263Z
 
 
 ## 20minutemail.com
@@ -20,6 +20,7 @@ yuoia.com
 
 ## 10minutesemail.net
 10minutesemail.net
+email.edu.pl
 
 ## cryptogmail.com
 labworld.org
@@ -84,6 +85,9 @@ rustracker.site
 filevino.com
 sharyndoll.com
 oreple.com
+refal.site
+crpotu.com
+qtxm.us
 
 ## emailfake.com
 tchoeo.com
@@ -128,6 +132,9 @@ livegolftv.com
 drhinoe.com
 distraplo.com
 filezu.site
+freebin.ru
+lamiproi.com
+aiuepd.com
 
 ## emailondeck.com
 matchingwrw.com
@@ -213,6 +220,7 @@ xlsmail.com
 vshgl.com
 btcmod.com
 pickuplanet.com
+aiuepd.com
 
 ## getnada.com
 tafmail.com
@@ -323,20 +331,31 @@ kvhrs.com
 
 ## abandonmail.com
 tartoor.space
+bananamail.org
+papayamailbox.com
+tartoor.club
 
 ## dodsi.com
 yevme.com
 
 ## gpa.lu
 btiidc.saucent.online
+tyjgnu.saucent.online
+7qzhh2.saucent.online
+k00uj6.saucent.online
 
 ## hizli.email
 hizliemail.net
+hizliemail.com
+hizli.email
 
 ## moakt.com
 bareed.ws
 dragonmail.live
 tmpmail.net
+tmpmail.org
+disbox.net
+tmpbox.net
 
 ## muellmail.com
 muellmail.com
@@ -350,10 +369,146 @@ mail.gen.tr
 ## gecicimail.com.tr
 epostamax.com
 upperemails.com
+elohellplayer.com
 
 ## gecicimail.co
 epostamax.com
 
 ## mohmal.com
 dragonmail.live
+
+## 10minutemail.co.za
+10minutemail.co.za
+
+## fex.plus
+mailto.plus
+
+## mailinator.com
+mailinator.com
+
+## mintemail.com
+ch.mintemail.com
+
+## tempinbox.xyz
+beezom.buzz
+fitshot.xyz
+
+## tempmail.co
+tempmail.co
+
+## maildrop.cc
+maildrop.cc
+
+## temprmail.com
+mailkert.com
+
+## tempr.email
+tempr.email
+discard.email
+discardmail.com
+discardmail.de
+spambog.com
+spambog.de
+spambog.ru
+0815.ru
+knol-power.nl
+freundin.ru
+smashmail.de
+s0ny.net
+lajoska.pe.hu
+1mail.x24hr.com
+from.onmypc.info
+now.mefound.com
+mowgli.jungleheart.com
+cr.cloudns.asia
+tls.cloudns.asia
+msft.cloudns.asia
+b.cr.cloudns.asia
+ssl.tls.cloudns.asia
+sweetxxx.de
+dvd.dns-cloud.net
+dvd.dnsabr.com
+bd.dns-cloud.net
+yx.dns-cloud.net
+shit.dns-cloud.net
+shit.dnsabr.com
+eu.dns-cloud.net
+eu.dnsabr.com
+asia.dnsabr.com
+8.dnsabr.com
+pw.8.dnsabr.com
+mm.8.dnsabr.com
+23.8.dnsabr.com
+pw.epac.to
+postheo.de
+sexy.camdvr.org
+888.dns-cloud.net
+adult-work.info
+trap-mail.de
+m.cloudns.cl
+you.has.dating
+t.woeishyang.com
+badlion.co.uk
+fshare.ootech.vn
+pflege-schoene-haut.de
+kaaaxcreators.tk
+mail.kaaaxcreators.tk
+32core.live
+tokyoto.site
+hidemyass.fun
+solpatu.space
+mails.v2-ray.net
+virtualdepot.store
+panarabanesthesia2021.live
+mail.a1.wtf
+discardmail.ninja
+mail.lgbtiqa.xyz
+rcedu.team
+discardmail.live
+nccedu.team
+nccedu.media
+discardmail.computer
+streamboost.xyz
+taiwanccedu.studio
+students.taiwanccedu.studio
+students.rcedu.team
+so4ever.codes
+okmail.p-e.kr
+geekpro.org
+fm.cloudns.nz
+a.fm.cloudns.nz
+mail.fm.cloudns.nz
+pw.fm.cloudns.nz
+aa.668mail.top
+gollum.fischfresser.de
+hotbird.giize.com
+a.z9.cloudns.nz
+z9.z9.cloudns.nz
+as10.ddnsfree.com
+tempmail-1.net
+tempmail-2.net
+tempmail-3.net
+tempmail-4.net
+tempmail-5.net
+disposable-1.net
+disposable-2.net
+disposable-3.net
+disposable-4.net
+try.z9.cloudns.nz
+mpszcsoport.xyz
+wellvalleyedu.cf
+mehr-bitcoin.de
+nhn.edu.vn
+hepsicrack.cf
+edukansassu12a.cf
+a1b2.cloudns.ph
+pecinan.net
+budaya-tionghoa.com
+pecinan.org
+budayationghoa.com
+tempxmail.info
+tempmail.digital
+
+## mailsac.com
+mailsac.com
 
