@@ -439,6 +439,10 @@
 
 ## muellmail.com
 - muellmail.com
+- muell.monster
+- ultra.fyi
+- fukaru.com
+- muell.icu
 
 ## tempmail.cn
 - tempmail.cn
@@ -485,6 +489,7 @@
 ## temprmail.com
 - mailkert.com
 - beins.info
+- maito.space
 
 ## tempr.email
 - tempr.email
@@ -604,6 +609,7 @@
 
 ## tempmail.tel
 - appleparcel.com
+- getdeadshare.com
 
 ## tempos.email
 - smartinbox.online
@@ -611,6 +617,12 @@
 ## 10-minuten-mail.de
 - 10-minuten-mail.de
 
+## 10minuteemails.com
+- starmaker.email
+
+## dispemail.com
+- analyzerly.com
 
 
-Last Update: 2022-02-28T11:27:31.384Z
+
+Last Update: 2022-02-28T12:36:50.998Z
