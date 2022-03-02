@@ -13,6 +13,7 @@ You may use one of these formats to have access to the information flow in your 
 [Markdown](markdown/README.md)
 
 [Json](json/data.json)
+This format supports firstseen,lastseen,randomSubdomain properties
 
 [Txt](txt/data.txt)
 
@@ -27,4 +28,9 @@ const { isFakeDomain, isFakeEmail } = require('fakefilter')
 
 console.log(isFakeDomain('domain.com'))
 console.log(isFakeEmail('user@domain.com'))
+```
+
+Test:
+```
+node index.js
 ```
