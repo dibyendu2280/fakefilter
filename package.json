@@ -1,6 +1,6 @@
 {
   "name": "fakefilter",
-  "version": "0.1.17",
+  "version": "0.1.18",
   "description": "reliable fake and temp email filter solution for site operators",
   "main": "index.js",
   "scripts": {
@@ -22,5 +22,6 @@
   "bugs": {
     "url": "https://github.com/7c/fakefilter/issues"
   },
-  "homepage": "https://github.com/7c/fakefilter#readme"
+  "homepage": "https://github.com/7c/fakefilter#readme",
+  "dependencies": {}
 }

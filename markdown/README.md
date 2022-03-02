@@ -236,6 +236,7 @@
 - mailpluss.com
 - gmx.fit
 - yaungshop.com
+- singmails.com
 
 ## emailondeck.com
 - matchingwrw.com
@@ -906,7 +907,8 @@
 
 ## gpa.lu
 - saucent.online
+- oq5.saucent.online
 
 
 
-Last Update: 2022-03-02T12:52:56.962Z
+Last Update: 2022-03-02T14:49:16.411Z

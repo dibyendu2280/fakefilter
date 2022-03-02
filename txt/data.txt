@@ -1,6 +1,6 @@
 # Fake and Temp Mail Providers
 # https://github.com/7c/fakefilter
-# Last Update: 2022-03-02T12:52:56.962Z
+# Last Update: 2022-03-02T14:49:16.411Z
 
 
 ## 20minutemail.com
@@ -239,6 +239,7 @@ devinaaureel.art
 mailpluss.com
 gmx.fit
 yaungshop.com
+singmails.com
 
 ## emailondeck.com
 matchingwrw.com
@@ -909,4 +910,5 @@ tempmail.digital
 
 ## gpa.lu
 saucent.online
+oq5.saucent.online
 
