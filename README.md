@@ -7,6 +7,9 @@ There are other lists like https://gist.github.com/adamloving/4401361 , https://
 ## Adding new Providers
 Please help us to add new Providers to this list, simply create an issue with the title as providers main sitedomain, this way we can group them by domain. Your help is appreciated.
 
+## Online Formats
+We have implemented a RESTful API, you can check the API at [fakefilter.net](https://fakefilter.net/static/docs/restful/). This database is aimed to serve realtime, so once we detect a new domain, this API will have it. We recommend using the Offline format as backup since we cannot guarantee the uptime.
+
 ## Offline Formats
 You may use one of these formats to have access to the information flow in your favorite programming language:
 
