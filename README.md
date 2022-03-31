@@ -4,6 +4,16 @@ The intention of this project is to sweep temporary and fake email addresses fro
 # Why FakeFilter
 There are other lists like https://gist.github.com/adamloving/4401361 , https://disify.com/ , https://github.com/wesbos/burner-email-providers , https://github.com/disposable-email-domains/disposable-email-domains , https://github.com/elliotjreed/disposable-emails-filter-php - they do work with submissions. This is greatly appreciated service for the community. We want to thank to them. FakeFilter has different approach: we do actively monitor all known providers and get their domains almost realtime and distribute daily. All our system is automated. Your help is still required; if you submit us new providers, we will write services to watch those providers REALTIME. Users do have rights to fake their emails, but also service providers do have the right to know about this fact. We have nothing against free/fake services, this service aims to be automated and reliable.
 
+# Stats
+## Daily Coverage
+Amount of coverage, actions against all known Disposable Email Providers per Day
+![Daily Coverage](assets/img/chart1.png)
+
+## Daily Unique Disposable Domains
+Number of unique known validated Disposable Domains in Total at given Day
+![Daily Disposable Domains](assets/img/chart2.png)
+
+
 ## Adding new Providers
 Please help us to add new Providers to this list, simply create an issue with the title as providers main sitedomain, this way we can group them by domain. Your help is appreciated.
 
