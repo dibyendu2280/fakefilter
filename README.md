@@ -13,6 +13,8 @@ Amount of coverage, actions against all known Disposable Email Providers per Day
 Number of unique known validated Disposable Domains in Total at given Day
 ![Daily Disposable Domains](assets/img/chart2.png)
 
+## Success Rate Charts
+We monitor every disposable email provider we know about and make charts about success rate in % per day. You can access provider based success rate charts at [here](CHARTS.md)
 
 ## Adding new Providers
 Please help us to add new Providers to this list, simply create an issue with the title as providers main sitedomain, this way we can group them by domain. Your help is appreciated.
