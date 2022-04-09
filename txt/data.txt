@@ -1,6 +1,6 @@
 # Fake and Temp Mail Providers
 # https://github.com/7c/fakefilter
-# Last Update: 2022-04-09T00:00:22.183Z
+# Last Update: 2022-04-09T12:15:30.976Z
 
 
 ## 20minutemail.com
@@ -517,6 +517,9 @@ transmute.us
 localtank.com
 igtook.org
 nomnomca.com
+urbansvg.com
+01852990.ga
+lersptear.com
 
 ## emailfake.com
 tchoeo.com
@@ -992,6 +995,11 @@ icenhl.com
 pharmafactsforum.com
 goodvps.us
 lafarmaciachina.com
+partnered.systems
+newsote.com
+aevtpet.com
+iymktphn.com
+clk2020.org
 
 ## emailondeck.com
 matchingwrw.com
@@ -1025,6 +1033,7 @@ zjhplayback.com
 lfmwrist.com
 vthreadeda.com
 glsupposek.com
+htpquiet.com
 
 ## fakemail.io
 fakemail.io
@@ -1536,6 +1545,9 @@ inyoung.shop
 codup.site
 newsote.com
 naverapp.com
+devib.site
+cheapnitros.com
+ezoworld.info
 
 ## getnada.com
 tafmail.com
@@ -2579,6 +2591,12 @@ specialkien.club
 fnaul.com
 asistx.net
 digimexplus.com
+devib.site
+devot.site
+niatlsu.com
+soju.buzz
+icmarottabasile.it
+noisemails.com
 
 ## mailcatch.com
 mailcatch.com
