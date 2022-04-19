@@ -264,8 +264,14 @@ Per Provider Success Rate per Day - A lower Success rate might mean different th
 ### spamdecoy.net
 ![Success Rate for spamdecoy.net](assets/img/success-rate-spamdecoy.net.png)
 
+### spamgourmet.com
+![Success Rate for spamgourmet.com](assets/img/success-rate-spamgourmet.com.png)
+
 ### spoofmail.de
 ![Success Rate for spoofmail.de](assets/img/success-rate-spoofmail.de.png)
+
+### t-mail.org
+![Success Rate for t-mail.org](assets/img/success-rate-t-mail.org.png)
 
 ### temp-inbox.com
 ![Success Rate for temp-inbox.com](assets/img/success-rate-temp-inbox.com.png)
@@ -314,6 +320,9 @@ Per Provider Success Rate per Day - A lower Success rate might mean different th
 
 ### tempo-mail.xyz
 ![Success Rate for tempo-mail.xyz](assets/img/success-rate-tempo-mail.xyz.png)
+
+### temporary-mail.net
+![Success Rate for temporary-mail.net](assets/img/success-rate-temporary-mail.net.png)
 
 ### temporarymail.com
 ![Success Rate for temporarymail.com](assets/img/success-rate-temporarymail.com.png)
