@@ -252,6 +252,9 @@ Per Provider Success Rate per Day - A lower Success rate might mean different th
 ### niepodam.pl
 ![Success Rate for niepodam.pl](assets/img/success-rate-niepodam.pl.png)
 
+### nolog.email
+![Success Rate for nolog.email](assets/img/success-rate-nolog.email.png)
+
 ### phaantm.de
 ![Success Rate for phaantm.de](assets/img/success-rate-phaantm.de.png)
 
@@ -317,6 +320,9 @@ Per Provider Success Rate per Day - A lower Success rate might mean different th
 
 ### tempmailo.com
 ![Success Rate for tempmailo.com](assets/img/success-rate-tempmailo.com.png)
+
+### tempo-email.com
+![Success Rate for tempo-email.com](assets/img/success-rate-tempo-email.com.png)
 
 ### tempo-mail.xyz
 ![Success Rate for tempo-mail.xyz](assets/img/success-rate-tempo-mail.xyz.png)
