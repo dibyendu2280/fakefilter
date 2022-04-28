@@ -183,6 +183,9 @@ Per Provider Success Rate per Day - A lower Success rate might mean different th
 ### instantemailaddress.com
 ![Success Rate for instantemailaddress.com](assets/img/success-rate-instantemailaddress.com.png)
 
+### linshi-email.com
+![Success Rate for linshi-email.com](assets/img/success-rate-linshi-email.com.png)
+
 ### lroid.com
 ![Success Rate for lroid.com](assets/img/success-rate-lroid.com.png)
 
