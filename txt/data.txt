@@ -1,6 +1,6 @@
 # Fake and Temp Mail Providers
 # https://github.com/7c/fakefilter
-# Last Update: 2022-05-02T00:05:28.036Z
+# Last Update: 2022-05-03T00:05:37.310Z
 
 
 ## 20minutemail.com
@@ -666,6 +666,9 @@ x4u.me
 cardkurd.com
 ggo.one
 lovebitan.xyz
+fitanu.info
+docze.site
+esbuah.nl
 
 ## emailfake.com
 tchoeo.com
@@ -1286,6 +1289,7 @@ masjoco.com
 sanalgos.site
 warman.global
 lovebitan.xyz
+pzuilop.de
 
 ## emailondeck.com
 matchingwrw.com
@@ -1339,6 +1343,7 @@ flevelsg.com
 bvoxsleeps.com
 dushirts.com
 ujwrappedm.com
+oxnipaths.com
 
 ## fakemail.io
 fakemail.io
@@ -1995,6 +2000,9 @@ newshnb.com
 lsnttttw.com
 ruomvpp.com
 tigoco.tk
+eeaaites.com
+fixthisrecipe.com
+pakkaji.com
 
 ## getnada.com
 tafmail.com
@@ -2447,6 +2455,7 @@ njhdes.xyz
 oxsgyd.fun
 cfvgftv.in
 kdxcvft.xyz
+qbsgdf.xyz
 
 ## trashmail.com
 my10minutemail.com
@@ -3210,6 +3219,13 @@ agave.buzz
 duniakeliling.com
 shopmizi.com
 raihnkhalid.codes
+sanvekhuyenmai.com
+aabop.tk
+jidanshoppu.com
+itm311.com
+clk2020.org
+yandex.cfd
+mumbama.com
 
 ## mailcatch.com
 mailcatch.com
