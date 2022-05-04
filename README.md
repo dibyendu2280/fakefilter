@@ -33,17 +33,32 @@ This format supports firstseen,lastseen,randomSubdomain properties
 [Txt](txt/data.txt)
 
 ## Javascript
-We have implemented npm/javascript interface for Javascript Developers
+We have implemented npm/javascript interface for Javascript Developers as demonstration
 
 `npm i --save fakefilter`
 
-Demo:
+You have to make sure that this npm package is always up2date in order this static implementation to work as designed.
+
+Offline Lookup:
 ```
 const { isFakeDomain, isFakeEmail } = require('fakefilter')
 
 console.log(isFakeDomain('domain.com'))
 console.log(isFakeEmail('user@domain.com'))
 ```
+
+
+Online Lookup:
+this version does not throw at all. You either get null (which indicates any error) or false or the object as reply
+```
+## also see examples/online.js
+const { isFakeDomainOnline, isFakeEmailOnline } = require('fakefilter')
+
+console.log(await isFakeDomainOnline('domain.com'))
+console.log(await isFakeEmailOnline('user@domain.com'))
+
+```
+
 
 Test:
 ```
