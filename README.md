@@ -49,6 +49,7 @@ console.log(isFakeEmail('user@domain.com'))
 
 
 Online Lookup:
+
 this version does not throw at all. You either get null (which indicates any error) or false or the object as reply
 ```
 ## also see examples/online.js
