@@ -32,7 +32,10 @@ This format supports firstseen,lastseen,randomSubdomain properties
 
 [Txt](txt/data.txt)
 
-## Javascript
+## Whitelist
+We whitelist major well-known providers from being blocked from fakefilter, just to make sure we do not add them automatically from our system. Some providers offer @gmail<dot>com emails, adding such domains would be painful for the community.
+
+## Javascript Interface
 We have implemented npm/javascript interface for Javascript Developers as demonstration
 
 `npm i --save fakefilter`
