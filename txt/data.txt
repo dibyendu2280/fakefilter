@@ -1,6 +1,6 @@
 # Fake and Temp Mail Providers
 # https://github.com/7c/fakefilter
-# Last Update: 2022-05-12T00:06:04.158Z
+# Last Update: 2022-05-13T00:04:31.303Z
 
 
 ## 20minutemail.com
@@ -712,6 +712,13 @@ giaovienvn.gq
 sanvekhuyenmai.com
 happiseektest.com
 richocobrown.online
+teslax.me
+naverapp.com
+shopmizi.com
+thesweetshop.me
+usermania.online
+3xpl0it.vip
+djmoon.ml
 
 ## emailfake.com
 tchoeo.com
@@ -1379,6 +1386,13 @@ crossfitcoastal.com
 chaatalop.site
 pusatinfokita.com
 ririsbeautystore.com
+v-mail.xyz
+kangsohang.com
+schule-breklum.de
+tukang.codes
+benink.site
+lovebite.net
+nenianggraeni.art
 
 ## emailondeck.com
 matchingwrw.com
@@ -1442,6 +1456,7 @@ yremovedr.com
 bfncaring.com
 shoulderiu.com
 hprepaidbv.com
+jmalaysiaqc.com
 
 ## fakemail.io
 fakemail.io
@@ -2148,6 +2163,9 @@ samaltour.site
 eihnh.com
 kingice-store.com
 breaksmedia.com
+eeothno.com
+easygbd.com
+djmoon.ml
 
 ## getnada.com
 tafmail.com
@@ -2280,6 +2298,8 @@ decabg.eu
 systemwarsmagazine.com
 spicethainj.com
 fxcoral.biz
+mailo.icu
+forexnews.bg
 
 ## yopmail.com
 yopmail.com
@@ -3433,6 +3453,11 @@ ggo.one
 wisbuy.shop
 bestiengine.com
 diendanit.vn
+fidoomail.xyz
+outlook.sbs
+pzikteam.tk
+tuxreportsnews.com
+gwenbd94.com
 
 ## mailcatch.com
 mailcatch.com
@@ -3517,6 +3542,7 @@ bunlets.com
 chokxus.com
 angeleslid.com
 abincol.com
+dufeed.com
 
 ## 10minemail.com
 tourcc.com
@@ -3566,6 +3592,7 @@ angeleslid.com
 bunlets.com
 azteen.com
 dmosoft.com
+doerma.com
 
 ## throwawaymail.com
 mywrld.top
