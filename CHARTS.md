@@ -309,6 +309,9 @@ Per Provider Success Rate per Day - A lower Success rate might mean different th
 ### tempmail.dev
 ![Success Rate for tempmail.dev](assets/img/success-rate-tempmail.dev.png)
 
+### tempmail.net
+![Success Rate for tempmail.net](assets/img/success-rate-tempmail.net.png)
+
 ### tempmail.ninja
 ![Success Rate for tempmail.ninja](assets/img/success-rate-tempmail.ninja.png)
 
