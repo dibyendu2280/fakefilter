@@ -1,6 +1,6 @@
 {
   "name": "fakefilter",
-  "version": "0.1.112",
+  "version": "0.1.113",
   "description": "reliable fake and temp email filter solution for site operators",
   "main": "index.js",
   "scripts": {
