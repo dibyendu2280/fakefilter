@@ -2249,6 +2249,7 @@
 - mail-amazon.us
 - gssetdh.com
 - hula3s.com
+- leg10.xyz
 
 ## getnada.com
 - tafmail.com
@@ -3574,6 +3575,7 @@
 - eamrhh.com
 - netvemovie.com
 - mobilebankapp.org
+- adsensekorea.com
 
 ## mailcatch.com
 - mailcatch.com
@@ -3787,4 +3789,4 @@
 
 
 
-Last Update: 2022-05-18T21:38:31.331Z
+Last Update: 2022-05-19T00:06:23.809Z
