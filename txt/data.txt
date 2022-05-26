@@ -1,6 +1,6 @@
 # Fake and Temp Mail Providers
 # https://github.com/7c/fakefilter
-# Last Update: 2022-05-25T00:05:52.052Z
+# Last Update: 2022-05-26T00:06:12.697Z
 
 
 ## 20minutemail.com
@@ -777,6 +777,8 @@ olinel.ga
 cdnlagu.com
 itsahmad.me
 gasssmail.com
+uptownrp.id
+belchan.tk
 
 ## emailfake.com
 tchoeo.com
@@ -1503,6 +1505,11 @@ pedangcompany.com
 fpfc.cf
 storebas.site
 tedesafia.com
+santuy.email
+shopmizi.com
+cdvaldagno.it
+mailpremium.net
+puxa.top
 
 ## emailondeck.com
 matchingwrw.com
@@ -1578,6 +1585,7 @@ teicarried.com
 hximouthlq.com
 qzdnetf.com
 mufollowsa.com
+jolongestr.com
 
 ## fakemail.io
 fakemail.io
@@ -2342,6 +2350,11 @@ maoaokachima.com
 akmra.com
 hansenhu.com
 friendsack.com
+securebitcoin.agency
+uptownrp.id
+cbarato.vip
+avoncons.store
+king.buzz
 
 ## getnada.com
 tafmail.com
@@ -3692,6 +3705,10 @@ digital-kitchen.tech
 npfd.gq
 uptownrp.id
 akmra.com
+harvard.gq
+papakiung.com
+transmute.us
+termakan.com
 
 ## mailcatch.com
 mailcatch.com
@@ -3784,6 +3801,7 @@ hbehs.com
 dakcans.com
 doerma.com
 duetube.com
+about27.com
 
 ## 10minemail.com
 tourcc.com
@@ -3841,6 +3859,7 @@ dakcans.com
 roxoas.com
 hbehs.com
 dufeed.com
+sinyago.com
 
 ## throwawaymail.com
 mywrld.top
