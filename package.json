@@ -1,7 +1,8 @@
 {
   "name": "fakefilter",
-  "version": "0.1.123",
+  "version": "0.1.124",
   "description": "reliable fake and temp email filter solution for site operators",
+  "license": "BSD-3-Clause",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -18,7 +19,6 @@
     "filter"
   ],
   "author": "7c",
-  "license": "ISC",
   "bugs": {
     "url": "https://github.com/7c/fakefilter/issues"
   },
