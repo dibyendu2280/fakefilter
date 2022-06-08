@@ -1,6 +1,6 @@
 # Fake and Temp Mail Providers
 # https://github.com/7c/fakefilter
-# Last Update: 2022-06-07T00:05:59.191Z
+# Last Update: 2022-06-08T00:06:08.933Z
 
 
 ## 20minutemail.com
@@ -820,6 +820,11 @@ saidytb.ml
 tesmail.site
 financaswsbz.com
 realsoul.in
+mail123.club
+partnered.systems
+boatparty.today
+fighter.systems
+kamis.me
 
 ## emailfake.com
 tchoeo.com
@@ -1593,6 +1598,8 @@ pastipass.com
 whymustyarz.com
 letshack.cc
 contabilidadebrasil.org
+netvemovie.com
+fleetcor.careers
 
 ## emailondeck.com
 matchingwrw.com
@@ -1678,6 +1685,7 @@ bohgenerate.com
 creatingxs.com
 delaysrnxf.com
 gottakh.com
+yadaptorym.com
 
 ## fakemail.io
 fakemail.io
@@ -2491,6 +2499,11 @@ mailpremium.net
 buntatukapro.com
 invecemtm.tech
 gwenbd94.com
+fighter.systems
+cakesrecipesbook.com
+shoplebs.club
+coffeepancakewafflebacon.com
+dimana.live
 
 ## getnada.com
 tafmail.com
@@ -2945,6 +2958,7 @@ pubwarez.com
 mrha.win
 miruly.com
 mytacticaldepot.com
+tinorecords.com
 
 ## tmailweb.com
 sokuyo.xyz
@@ -3898,6 +3912,8 @@ trackworld.site
 smulevip.com
 uandresbello.tk
 freshevent.store
+sepican.site
+jucky.net
 
 ## mailcatch.com
 mailcatch.com
@@ -4005,6 +4021,7 @@ falkyz.com
 nzaif.com
 musezoo.com
 krunsea.com
+oceore.com
 
 ## 10minemail.com
 tourcc.com
@@ -4076,6 +4093,7 @@ krunsea.com
 iconzap.com
 falkyz.com
 nzaif.com
+musezoo.com
 
 ## throwawaymail.com
 mywrld.top
