@@ -1,6 +1,6 @@
 # Fake and Temp Mail Providers
 # https://github.com/7c/fakefilter
-# Last Update: 2022-06-09T00:06:14.876Z
+# Last Update: 2022-06-10T00:05:56.264Z
 
 
 ## 20minutemail.com
@@ -829,6 +829,12 @@ nms3.at
 tuxreportsnews.com
 seventol.xyz
 arss.me
+chaos.ml
+tunrahn.com
+levaetraz.tk
+bosterpremium.com
+carras.ga
+thebigbang.tk
 
 ## emailfake.com
 tchoeo.com
@@ -1609,6 +1615,8 @@ kellycro.ml
 esbuah.nl
 lhtstci.com
 aloxy.ga
+abreutravel.com
+buzzcol.com
 
 ## emailondeck.com
 matchingwrw.com
@@ -1695,6 +1703,7 @@ creatingxs.com
 delaysrnxf.com
 gottakh.com
 yadaptorym.com
+ehnorthernz.com
 
 ## fakemail.io
 fakemail.io
@@ -2516,6 +2525,10 @@ dimana.live
 anjayy.pw
 traz.cc
 tuxreportsnews.com
+buzzcol.com
+brazuka.ga
+roadbike.ga
+aloxy.ga
 
 ## getnada.com
 tafmail.com
@@ -3933,6 +3946,8 @@ d-ax.xyz
 eeaaites.com
 tfinest.com
 nobullpc.com
+seventol.store
+traz.cc
 
 ## mailcatch.com
 mailcatch.com
