@@ -231,6 +231,9 @@ Per Provider Success Rate per Day - A lower Success rate might mean different th
 ### mailsac.com
 ![Success Rate for mailsac.com](assets/img/success-rate-mailsac.com.png)
 
+### minimail.eu.org
+![Success Rate for minimail.eu.org](assets/img/success-rate-minimail.eu.org.png)
+
 ### mintemail.com
 ![Success Rate for mintemail.com](assets/img/success-rate-mintemail.com.png)
 
