@@ -924,6 +924,7 @@
 - digital-kitchen.tech
 - pradabakery.com
 - opticdesk.xyz
+- salecse.tk
 
 ## emailfake.com
 - tchoeo.com
@@ -1788,6 +1789,8 @@
 - machinetest.com
 - x4u.me
 - snehadas.rocks
+- aerobicservice.com
+- daxur.xyz
 
 ## emailondeck.com
 - matchingwrw.com
@@ -1896,6 +1899,7 @@
 - proceedwky.com
 - swimminggkm.com
 - nmappingqk.com
+- hseedsl.com
 
 ## fakemail.io
 - fakemail.io
@@ -2808,6 +2812,9 @@
 - forumbens.website
 - jannat.ga
 - enewsmap.com
+- hi-litedentallab.com
+- laudmed.com
+- otpku.com
 
 ## getnada.com
 - tafmail.com
@@ -4344,6 +4351,8 @@
 - xvector.org
 - rxking.me
 - forumbens.site
+- ip-u.tech
+- virginsrus.xyz
 
 ## mailcatch.com
 - mailcatch.com
@@ -4589,6 +4598,7 @@
 
 ## default.tmail.thehp.in
 - a.zeemail.xyz
+- b.zeemail.xyz
 
 ## t-mail.org
 - devopstech.org
@@ -4633,4 +4643,4 @@
 
 
 
-Last Update: 2022-07-07T00:07:24.150Z
+Last Update: 2022-07-08T00:06:50.651Z
