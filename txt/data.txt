@@ -1,6 +1,6 @@
 # Fake and Temp Mail Providers
 # https://github.com/7c/fakefilter
-# Last Update: 2022-07-11T00:06:34.507Z
+# Last Update: 2022-07-12T00:07:01.471Z
 
 
 ## 20minutemail.com
@@ -936,6 +936,14 @@ atucotejo.com
 encuestan.com
 badungmail.cf
 shoplebs.space
+gumaygo.com
+wryzpro.com
+encuestas.live
+fangzi.cf
+vgvgvgv.tk
+serversiap.com
+apotekberjalan.com
+hairstrule.xyz
 
 ## emailfake.com
 tchoeo.com
@@ -1811,6 +1819,12 @@ noquierobasura.ga
 asiadnsabr.com
 likere.ga
 snehadas.site
+gmailines.site
+axtonic.me
+mohcine.ml
+easilys.tech
+hoangticusa.com
+sapu.me
 
 ## emailondeck.com
 matchingwrw.com
@@ -1923,6 +1937,7 @@ hseedsl.com
 sktzmobile.com
 wculturey.com
 ordinarybzi.com
+qfavori.com
 
 ## fakemail.io
 fakemail.io
@@ -2845,6 +2860,7 @@ persatuanburuh.us
 aduhsakit.ga
 memek.ml
 ip-u.tech
+privateinvestigationschool.com
 
 ## getnada.com
 tafmail.com
@@ -4394,6 +4410,8 @@ lebaominh.ga
 traz.xyz
 ehmhondajazz.buzz
 netmon.ir
+inhost.systems
+goliszek.net
 
 ## mailcatch.com
 mailcatch.com
@@ -4519,6 +4537,8 @@ lankew.com
 weepm.com
 hekarro.com
 meidir.com
+lodores.com
+runfons.com
 
 ## 10minemail.com
 tourcc.com
@@ -4608,6 +4628,8 @@ lankew.com
 lenfly.com
 kahase.com
 shbiso.com
+tebyy.com
+opude.com
 
 ## throwawaymail.com
 mywrld.top
@@ -4643,6 +4665,7 @@ b.zeemail.xyz
 
 ## t-mail.org
 devopstech.org
+temp-mails.co
 
 ## temporary-mail.net
 bytetutorials.net
