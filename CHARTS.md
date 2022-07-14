@@ -183,6 +183,9 @@ Per Provider Success Rate per Day - A lower Success rate might mean different th
 ### instantemailaddress.com
 ![Success Rate for instantemailaddress.com](assets/img/success-rate-instantemailaddress.com.png)
 
+### jooko.info
+![Success Rate for jooko.info](assets/img/success-rate-jooko.info.png)
+
 ### linshi-email.com
 ![Success Rate for linshi-email.com](assets/img/success-rate-linshi-email.com.png)
 
@@ -263,6 +266,9 @@ Per Provider Success Rate per Day - A lower Success rate might mean different th
 
 ### phaantm.de
 ![Success Rate for phaantm.de](assets/img/success-rate-phaantm.de.png)
+
+### poo.email
+![Success Rate for poo.email](assets/img/success-rate-poo.email.png)
 
 ### shitmail.me
 ![Success Rate for shitmail.me](assets/img/success-rate-shitmail.me.png)
