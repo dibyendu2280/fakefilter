@@ -23,5 +23,7 @@
     "url": "https://github.com/7c/fakefilter/issues"
   },
   "homepage": "https://github.com/7c/fakefilter#readme",
-  "dependencies": {}
+  "dependencies": {
+    "express": "^5.1.0"
+  }
 }
